@@ -1,4 +1,4 @@
-import footerLogo from '../../assets/logo.svg'
+import footerLogo from '../../assets/logo-footer.svg'
 import pkg from '../../../package.json'
 import './style.css'
 
